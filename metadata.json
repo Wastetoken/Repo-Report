@@ -1,0 +1,5 @@
+{
+  "name": "Repo Inspector",
+  "description": "A GitHub repository health and popularity inspector with AI-powered explanations and spider graph visualizations.",
+  "requestFramePermissions": []
+}
